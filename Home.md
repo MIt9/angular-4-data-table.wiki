@@ -1,1 +1,1 @@
-https://media.licdn.com/dms/image/C4E03AQGWKaGq2rE5fw/profile-displayphoto-shrink_800_800/0?e=1554336000&v=beta&t=M-qWuZLfikLv0cExf1v23o-TA7LUI3p![](https://media.licdn.com/dms/image/C4E03AQGWKaGq2rE5fw/profile-displayphoto-shrink_800_800/0?e=1554336000&v=beta&t=M-qWuZLfikLv0cExf1v23o-TA7LUI3p04FcndheIeNE)04FcndheIeNE
+![](https://media.licdn.com/dms/image/C4E03AQGWKaGq2rE5fw/profile-displayphoto-shrink_800_800/0?e=1554336000&v=beta&t=M-qWuZLfikLv0cExf1v23o-TA7LUI3p04FcndheIeNE)
